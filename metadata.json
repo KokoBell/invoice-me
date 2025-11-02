@@ -1,0 +1,5 @@
+
+{
+  "name": "InvoiceMe",
+  "description": "A client-side invoice generator that allows users to create, manage, and export professional invoices as PDFs. All data is stored securely in your browser's IndexedDB, ensuring privacy and offline access without needing an account."
+}
